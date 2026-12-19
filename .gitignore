@@ -1,0 +1,23 @@
+
+
+# Environment and secrets
+.env/
+.venv/
+venv/
+*.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Vector database
+qdrant_db/
+*.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
